@@ -3,12 +3,13 @@
 🧩 A plugin version of the Riftbreaker Dedicated server for WindowsGSM
 
 ## Notes
-- Found no documentation for now
+- you can change the mapsettings by clicking the Edit Config button in windowsgsm and edit the Server Start Param at the bottom 
 - none of the windowsgsm parameters are applied in any way besides the Server Start Param which are passed to the server exe as parameters
+- Found no documentation for now
 - feel free to contact me if you find a way how to set Port, name and stuff, best per commandline parameters
 
 ### Official Documentation
-🗃️ 
+🗃️ Found no documentation for now
 
 ### The Game
 🕹️ https://store.steampowered.com/app/780310/The_Riftbreaker/
